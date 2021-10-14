@@ -26,7 +26,7 @@ https://github.com/BNU-550/asp-razor-currencyconverter-EvanCastro/blob/master/Pa
 
 Explain the difference between client-side code and server-side code.
 
-[The client side code enables the client to download the application to their machine and they can execute this through any browser they choose. On the other hand, a server side code is executed on the server and cannot be accessed by the client. It also holds the databases used by clients.
+The client side code enables the client to download the application to their machine and they can execute this through any browser they choose. On the other hand, a server side code is executed on the server and cannot be accessed by the client. It also holds the databases used by clients.
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
@@ -36,4 +36,4 @@ Database application are used to search, sort, filter and execute desired action
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-ASP.net Core is a new version of Asp.net released by Microsoft. ASP.net webforms supports MVC, Web API and ASP.net web pages whereas ASP.NET Core supports only C# and F# language. ASP.Net is only built for windows whereas asp.net core is built for windows, mac and linux. 
+ASP.net Core is a new version of Asp.net released by Microsoft. ASP.net webforms supports MVC, Web API and ASP.net web pages whereas ASP.NET Core supports only C# and F# language. ASP .NET is only built for windows whereas asp.net core is built for windows, mac and Linux. 
