@@ -10,8 +10,7 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
-
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+![](https://github.com/BNU-550/asp-razor-currencyconverter-EvanCastro/blob/master/Images/name%20and%20email.png)
 
 
 ## Task 2 (4 marks)
